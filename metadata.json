@@ -1,0 +1,6 @@
+{
+  "name": "Student Insight & Engagement System (SIES)",
+  "description": "A rule-based college dashboard helping faculty understand academic struggles and helping faculty and seniors explore anonymous student engagement feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
